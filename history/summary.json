@@ -108,19 +108,19 @@
     "url": "https://group-beta.bricks.tools/api",
     "icon": "https://icons.duckduckgo.com/ip3/group-beta.bricks.tools.ico",
     "slug": "group-beta",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 444,
-    "timeDay": 351,
-    "timeWeek": 419,
-    "timeMonth": 444,
-    "timeYear": 444,
+    "status": "up",
+    "uptime": "97.78%",
+    "uptimeDay": "73.76%",
+    "uptimeWeek": "96.25%",
+    "uptimeMonth": "97.78%",
+    "uptimeYear": "97.78%",
+    "time": 433,
+    "timeDay": 330,
+    "timeWeek": 405,
+    "timeMonth": 433,
+    "timeYear": 433,
     "dailyMinutesDown": {
-      "2026-11-30": 0
+      "2026-11-30": 378
     }
   },
   {
