@@ -108,9 +108,9 @@
     "url": "https://group-beta.bricks.tools/api",
     "icon": "https://icons.duckduckgo.com/ip3/group-beta.bricks.tools.ico",
     "slug": "group-beta",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
@@ -119,7 +119,9 @@
     "timeWeek": 419,
     "timeMonth": 444,
     "timeYear": 444,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-11-30": 0
+    }
   },
   {
     "name": "Activity Log BETA",
