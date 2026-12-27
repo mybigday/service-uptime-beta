@@ -4,16 +4,16 @@
     "url": "https://display-beta.bricks.tools/api/workspace-public-health-check",
     "icon": "https://icons.duckduckgo.com/ip3/display-beta.bricks.tools.ico",
     "slug": "bricks-beta",
-    "status": "down",
+    "status": "up",
     "uptime": "99.96%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.41%",
+    "uptimeWeek": "99.92%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.94%",
-    "time": 538,
-    "timeDay": 466,
-    "timeWeek": 406,
-    "timeMonth": 424,
+    "time": 537,
+    "timeDay": 404,
+    "timeWeek": 398,
+    "timeMonth": 422,
     "timeYear": 519,
     "dailyMinutesDown": {
       "2026-06-06": 41,
@@ -24,7 +24,7 @@
       "2026-07-31": 35,
       "2026-10-01": 35,
       "2026-10-29": 18,
-      "2026-12-27": 0
+      "2026-12-27": 8
     }
   },
   {
